@@ -1,10 +1,12 @@
 export type Category =
   | 'Branding'
+  | 'Poster Design'
+  | 'Product Advertisement'
+  | 'Social Media Design'
   | 'Advertising'
   | 'Product'
   | 'Social Media'
   | 'Sports'
-  | 'Food'
   | 'Beauty'
   | 'Technology'
   | 'Experimental';
